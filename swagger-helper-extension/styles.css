@@ -1,0 +1,56 @@
+.swagger-copy-btn {
+  background: linear-gradient(135deg, #49cc90 0%, #35b37e 100%);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 10px;
+  margin-left: 10px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  box-shadow: 0 2px 4px rgba(73, 204, 144, 0.2);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  z-index: 10;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  line-height: 1;
+}
+
+.swagger-copy-btn:hover {
+  background: linear-gradient(135deg, #3b9c70 0%, #2e8b60 100%);
+  box-shadow: 0 4px 8px rgba(73, 204, 144, 0.3);
+  transform: translateY(-1px);
+}
+
+.swagger-copy-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 2px rgba(73, 204, 144, 0.2);
+}
+
+.swagger-copy-btn.copied {
+  background: #2d3748;
+  box-shadow: none;
+}
+
+/* Position adjustments */
+.swagger-copy-path-btn {
+  margin-top: 0;
+  vertical-align: middle;
+}
+
+.swagger-copy-url-btn, 
+.swagger-copy-curl-btn {
+  margin-bottom: 8px;
+  width: fit-content;
+}
+
+/* Make sure it sits well in the summary */
+.opblock-summary-path {
+  display: inline-flex !important;
+  align-items: center;
+}

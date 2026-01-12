@@ -1,0 +1,15 @@
+# Env
+.env
+
+# Binaries
+main
+gin-mall
+
+# IDE
+.idea/
+.vscode/
+.trae/
+.DS_Store
+
+# Go
+vendor/
